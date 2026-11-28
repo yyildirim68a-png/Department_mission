@@ -89,6 +89,14 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
 - Author: delete ", organized for Baruch by Sophia Gilbukh" from the workshop entry. Done; the entry now ends "hosted by
   the four institutions in rotation. The 2026 edition at Baruch covered ..." (no faculty name on page 5; this closes the
   open "whether to name Sophia on the workshop" item). Rebuilt, synced (md5 match), page 5 checked.
+- Repetition review (author: "is there any repetitions?" then "what do you recommend?"): structural repeats (tagline,
+  journal list, page 4 vs faculty pages, Institute cross-reference) kept. Fixed the one real repeat: page 2's findings
+  box duplicated page 4 (Coven landlords, Gilbukh agents) and the faculty pages verbatim. Partner edition's page 2 now
+  carries three studies NOT on page 4, so pages 2 and 4 introduce all six faculty once: Coven property taxes (R&R AER),
+  Hu AER 2024 (2047 leases), Yoon retail (R&R REE); `partners.FINDINGS`, used by `build_brief.py` when PARTNERS_ON.
+  Page 2 fits (Institute box still on page 2), 11 pp; the only cross-page sentence repeats left are page 2 vs the
+  faculty pages 6 and 11 (by design, the one-liners are the reference list). v4 rebuilt to a scratch file and
+  text-identical (9 pp) after the builder edit. Synced (md5 match). README row updated.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry
