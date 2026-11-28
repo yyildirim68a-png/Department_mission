@@ -74,6 +74,12 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   `partners.py`; Partners PDF rebuilt (11 pp), Dropbox copy md5-identical, page 5 rendered and checked.
 - Author: the NYC Metro workshop was on May 8 (matches the Zicklin events page date in the Shulman memo). Page 5 entry
   now "(May 8)"; Partners PDF rebuilt (11 pp), Dropbox copy md5-identical, page 5 rendered and checked.
+- Author supplied ~/Desktop/Poster.pdf ("we also had the attached industry conference"): Inaugural Baruch College
+  Affordable Housing Forum, Sept 23, 2026. Added as the last conference entry on page 5 (keynote Adam Phillips, NYC HPD;
+  four panels; participating institutions named, no moderator names). Poster copied to
+  `docs/2026-09-23_Affordable_Housing_Forum_Poster.pdf` (PDF, git-ignored); source note in partners.py docstring and
+  in the Shulman memo. Partners PDF rebuilt (11 pp; page 5 still fits with room), Dropbox copy md5-identical, page 5
+  rendered and checked.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry
