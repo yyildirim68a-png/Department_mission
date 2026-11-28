@@ -86,6 +86,9 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
 - With dates now on every entry, the AI Symposium (May 1) was listed after the workshop (May 8); swapped so the 2026
   list runs in date order (Jan 15, Apr 23, May 1, May 8, Sept 23). Rebuilt, synced (md5 match). Author asked for a
   detailed per-group reading of the full edition; given in chat (2026-11-28 evening).
+- Author: delete ", organized for Baruch by Sophia Gilbukh" from the workshop entry. Done; the entry now ends "hosted by
+  the four institutions in rotation. The 2026 edition at Baruch covered ..." (no faculty name on page 5; this closes the
+  open "whether to name Sophia on the workshop" item). Rebuilt, synced (md5 match), page 5 checked.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry
