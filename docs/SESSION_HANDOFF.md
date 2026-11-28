@@ -104,6 +104,11 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   Yildirim now appears in the front half only as Institute lead on page 2; his seven studies stay on page 10. Hu is
   on page 2 (AER 2024) and page 4 (MS 2025), different papers. Rebuilt (11 pp), page 4 rendered and checked, no
   cross-page sentence repeats beyond page 2 vs faculty pages, synced (md5 match); README and Shulman memo updated.
+- Author: "should I now include mine too?" Advice: not as a fifth page-4 item (no room; would make 12 pp; same
+  self-promotion point), but as one line in the page-2 findings box. Applied: page-2 findings now Hu (AER 2024),
+  Yildirim (JREFE 2024, risk retention one-liner), Yoon (R&R REE); Coven's property-tax line dropped since Coven has
+  page-4 item 01. Pages 2 and 4 together show each faculty member once, Hu twice. Rebuilt (11 pp, Institute box still
+  on page 2, page 2 rendered and checked), synced (md5 match), README updated.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry
