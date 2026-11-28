@@ -83,6 +83,9 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
 - Author: delete "Inaugural" from the forum entry ("I am not sure we have to mention this way"). Now "Baruch College
   Affordable Housing Forum (September 23)". The Baruch-NUS conference entry still begins "Inaugural" (its name in the
   annual report); author to say if that should go too. Rebuilt, synced (md5 match), page 5 checked.
+- With dates now on every entry, the AI Symposium (May 1) was listed after the workshop (May 8); swapped so the 2026
+  list runs in date order (Jan 15, Apr 23, May 1, May 8, Sept 23). Rebuilt, synced (md5 match). Author asked for a
+  detailed per-group reading of the full edition; given in chat (2026-11-28 evening).
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry
