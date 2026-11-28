@@ -66,6 +66,10 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   author chooses one document; if one document is chosen, send Partners and rebuild on Dec 10. Per-group takeaways
   given in chat (industry/sponsors: pages 2 and 4; advisory board: page 5; deans: cover, page 2 journals, page 5;
   academics: pages 3 and 5 seminar/workshop; policy and public agencies: pages 2 and 4). No files changed.
+- Author then: "delete the following... upcoming, Wednesday". `partners._simon_when` now returns "December 9, 2026" for
+  any build date (no stale "upcoming" after the event); Partners PDF rebuilt (11 pp, page 5 line now "(December 9,
+  2026)"), Dropbox copy in `Yildiray_Eun/Faculty Publications/` md5-identical, README row updated. Page 5 rendered and
+  checked. Other editions untouched.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry

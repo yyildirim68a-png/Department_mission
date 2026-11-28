@@ -1,0 +1,31 @@
+# Booklet build (Faculty Research Highlights, November 2026 edition)
+
+The October 2026 booklet (`../Faculty_Research_Highlights_Industry_Summaries.pdf`, 51 pp, ReportLab) arrived as a
+PDF only; no source existed. This folder rebuilds it from the PDF and adds the research-identity section.
+
+| File | Role |
+| --- | --- |
+| `extract_original.py` | Reads the October PDF with PyMuPDF and writes `content/original.json`: 6 faculty pages and 21 summaries with bold/italic markup preserved. |
+| `content/original.json` | The 21 summaries, verbatim. Never edit by hand; regenerate from the PDF. |
+| `content/coven_rr.py` | Joshua Coven's two R&R papers, summarized from the papers (`Joshua Coven/WP_*.pdf`), plus his repositioned focus/themes; merged in by `load_faculty()` in `build_booklet.py`. |
+| `content/rr_papers.py` | R&R papers featured for Gilbukh, Hu, Li and Yoon (summaries from `<faculty>/WP_*.pdf`) and their brief takeaways. |
+| `content/additions.py` | All new text: cover, about, Part I (identity, three questions, contributions, strategy), and per-faculty pipeline / recognition / other publications. Every item traces to the repo's md files, the faculty CVs or the faculty websites (see docstring). |
+| `build_booklet.py` | Typesets `../Faculty_Research_Highlights_Nov2026.pdf` with ReportLab (two passes for page numbers). Fonts: Georgia (headings) and Helvetica Neue (body) from macOS, because the original's Caladea/Carlito are not installed. |
+| `build_brief_v2.py` + `fonts/` | The same nine-page brief in the "sans" design (2026-11-25; after an annual-report web page the author liked): Montserrat headings, Source Sans 3 body, navy hero cover with a gold stat band (counts computed from the content), thin-rule tables. Content identical to the brief; set `BOOKLET_FONTS=sans` internally. Build: `python3 booklet/build_brief_v2.py Faculty_Research_Highlights_Nov2026_Brief_v2.pdf`. Fonts: see `fonts/README.md`. Web version: `docs/web/build_research_page.py`. |
+| `Faculty_Research_Highlights_Nov2026_Brief_v3.pdf` | Variant "findings" of the v2 design (2026-11-26, separate file at the author's request): page 2 replaces the repeated three-question mechanism list with "A few recent findings", three results quoted verbatim from the faculty pages (alphabetical by surname: Coven under revision at RFS, marked as such, Gilbukh RFS 2024, Hu Management Science 2026; list in `content/brief.py` FINDINGS; a fourth did not fit) and the cover's second "In this edition" line is shorter, and page 2 opens with a one-sentence introduction (the first sentence of industry.WHO[0], verbatim), then the statement box, then the journals/data paragraph, because the paragraph's second sentence restated the box (`content/brief.py` WHO0_INTRO). Pages 3-9 identical to v2. (A contact block on page 9 was tried and removed the same day at the author's request.) Build: `BRIEF_VARIANT=findings python3 booklet/build_brief_v2.py Faculty_Research_Highlights_Nov2026_Brief_v3.pdf` (the same switch works with `build_brief.py` for the classic design). |
+| `Faculty_Research_Highlights_Nov2026_Brief_v4.pdf` | v3 plus a real page-3 crosswalk (2026-11-26, separate file at the author's request): the Core/Related table (16 of 18 cells "Core", two "Related" that read as a ranking) is replaced by a six-row table whose three question columns hold the topic phrases from the "Faculty examples" lines (PILLARS 'who', parsed, first letter capitalised); the "Faculty examples" lines under the questions and the Core/Related note are dropped; the Principal markets column is dropped. Pages 1-2 and 4-9 identical to v3. Build: `BRIEF_VARIANT=crosswalk python3 booklet/build_brief_v2.py Faculty_Research_Highlights_Nov2026_Brief_v4.pdf`. |
+| `Faculty_Research_Highlights_Nov2026_Partners.pdf` | Partner edition (2026-11-28, 11 pp): v4 plus page 4 "Research with Direct Market Relevance" (four studies in some detail: Coven institutional landlords, Gilbukh agents/commissions, Li TBA/agency MBS, Yildirim CMBS risk retention; text in `content/partners.py`, every number from the booklet's own summaries) and page 5 "Convening the Field in New York City" (Distinguished Speaker Series incl. the Eli Simon event, listed by its date only, December 9, 2026; the 2026 conferences; the Sandy Klein seminar; industry on campus; sources in the module docstring). Faculty pages 6-11 identical to v4's 4-9. Built after David Shulman's comments (memo `docs/2026-11-28_shulman_feedback_funding_edition.md`). For targeted sends to funders and advisory board members; v4 stays the blast. Build: `BRIEF_VARIANT=partners python3 booklet/build_brief_v2.py Faculty_Research_Highlights_Nov2026_Partners.pdf`. |
+| `content/brief.py` + `build_brief.py` | The nine-page brief for industry partners and promotional use: cover, identity, three questions + crosswalk, one page per faculty member (the research-areas table was page 4 until 2026-11-26; it remains in the industry edition and on the web page) with a one-sentence takeaway per study (condensed from the bottom lines) and a compact pipeline box. Build: `python3 booklet/build_brief.py Faculty_Research_Highlights_Nov2026_Brief.pdf`. |
+| `content/industry.py` + `build_industry.py` | The 10-page industry edition (consulting and outreach): who we are / what we can do, expertise map, faculty pages, working with us + contact. Engagement modes are proposals for the author; contact block has [verify] placeholders. |
+| `verify_booklet.py` | Checks that every string of every original summary appears, in order, in the new PDF and that no summary exceeds two pages. |
+
+Rebuild and verify:
+
+```
+cd "<repo root>"
+python3 booklet/extract_original.py Faculty_Research_Highlights_Industry_Summaries.pdf booklet/content/original.json
+python3 booklet/build_booklet.py Faculty_Research_Highlights_Nov2026.pdf
+python3 booklet/verify_booklet.py Faculty_Research_Highlights_Nov2026.pdf
+```
+
+Last build 2026-11-24 (after Heejin Yoon's overview and themes were replaced with the text he supplied by email, pronoun corrected to "his"; FOCUS_OVERRIDE/THEMES_OVERRIDE in additions.py): long edition 72 pages (32 units, 752 strings checked, 0 failures); brief 10 pages (titles, journals, years and takeaways checked against original.json; every number in a takeaway appears in its bottom line).
