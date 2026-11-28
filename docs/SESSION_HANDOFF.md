@@ -109,6 +109,13 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   Yildirim (JREFE 2024, risk retention one-liner), Yoon (R&R REE); Coven's property-tax line dropped since Coven has
   page-4 item 01. Pages 2 and 4 together show each faculty member once, Hu twice. Rebuilt (11 pp, Institute box still
   on page 2, page 2 rendered and checked), synced (md5 match), README updated.
+- Author, mid-turn: "on page 4, right as the 5th one". Applied: the risk-retention study is page-4 item 05 (same text
+  as before), intro and cover line say "Five studies ... to CMBS risk retention", page-2 findings back to Coven
+  property taxes / Hu AER 2024 / Yoon retail (no study on both pages). Five items did not fit at the four-study
+  sizes (item 05 spilled to a 12th page), so `build_brief.py` sets page 4 a step smaller when PARTNERS_ON and five
+  studies (PT5: intro 9.4, head 10.2, where 8.4, text 8.5/10.3, row padding 3/4; the four-study sizes stay in the code).
+  Result 11 pp, page 4 body ends at y=712 with the footer at 747; page 4 rendered and checked (dense but clean).
+  v4 rebuilt to scratch: text-identical (9 pp). Synced (md5 match). README and Shulman memo updated.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry

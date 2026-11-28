@@ -42,4 +42,4 @@ David's comments address the funding pitch, not the mixed-list blast. v4 stays t
 sends to funders, add a "funder edition" = v4 + two pages: (a) convening (events above, verified wording),
 (b) four studies with market relevance at 100–120 words each (Coven SFR; Gilbukh commissions; Yildirim CMBS
 climate/ratings; Yoon nonbank mortgage or Li TBA liquidity: author's choice). Author chose two documents the same day; `Faculty_Research_Highlights_Nov2026_Partners.pdf` (11 pp) built
-(content `booklet/content/partners.py`, variant `BRIEF_VARIANT=partners`). Four studies: Coven, Gilbukh, Li, Yildirim; later the same day the author replaced his own CMBS study with Hu's Management Science 2025 corporate-relocation paper (Coven, Gilbukh, Hu, Li).
+(content `booklet/content/partners.py`, variant `BRIEF_VARIANT=partners`). Four studies: Coven, Gilbukh, Li, Yildirim; later the same day the author replaced his own CMBS study with Hu's Management Science 2025 corporate-relocation paper (Coven, Gilbukh, Hu, Li), then asked for his study back as a fifth item: page 4 now has five studies (Coven, Gilbukh, Hu, Li, Yildirim) in slightly smaller type.
