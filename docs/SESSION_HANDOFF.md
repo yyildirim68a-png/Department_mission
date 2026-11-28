@@ -97,6 +97,13 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   Page 2 fits (Institute box still on page 2), 11 pp; the only cross-page sentence repeats left are page 2 vs the
   faculty pages 6 and 11 (by design, the one-liners are the reference list). v4 rebuilt to a scratch file and
   text-identical (9 pp) after the builder edit. Synced (md5 match). README row updated.
+- Author (screenshot of page-4 item 04): "instead of this, should we have another faculty?" Recommended and applied:
+  the chair's CMBS risk-retention study on page 4 replaced by Hu's Management Science 2025 corporate-relocation paper
+  (question / finding / what it means, ~170 words, every number from original.json's summary; item placed
+  alphabetically: Coven, Gilbukh, Hu, Li). Cover line now "... from single-family landlords to the agency MBS market".
+  Yildirim now appears in the front half only as Institute lead on page 2; his seven studies stay on page 10. Hu is
+  on page 2 (AER 2024) and page 4 (MS 2025), different papers. Rebuilt (11 pp), page 4 rendered and checked, no
+  cross-page sentence repeats beyond page 2 vs faculty pages, synced (md5 match); README and Shulman memo updated.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry
