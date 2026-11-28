@@ -80,6 +80,9 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   `docs/2026-09-23_Affordable_Housing_Forum_Poster.pdf` (PDF, git-ignored); source note in partners.py docstring and
   in the Shulman memo. Partners PDF rebuilt (11 pp; page 5 still fits with room), Dropbox copy md5-identical, page 5
   rendered and checked.
+- Author: delete "Inaugural" from the forum entry ("I am not sure we have to mention this way"). Now "Baruch College
+  Affordable Housing Forum (September 23)". The Baruch-NUS conference entry still begins "Inaugural" (its name in the
+  annual report); author to say if that should go too. Rebuilt, synced (md5 match), page 5 checked.
 
 ## 2026-11-28: David Shulman's comments on the brief; partner edition built (v4 + 2 pages)
 - The author emailed the brief to David Shulman (advisory board) on 2026-11-24 for feedback on attracting industry
