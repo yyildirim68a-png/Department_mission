@@ -57,6 +57,23 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (evening, 2): the blast went out; what was sent and how it reads
+- SENT 2026-11-30 17:16 from the Institute's iContact account (from name "The Steven L. Newman Real Estate
+  Institute", reply-to newman.institute@baruch.cuny.edu). Subject: "Baruch College Real Estate Faculty Research
+  Highlights: November 2026". The author did not send the teaser: he pasted the whole partner web page
+  (`Faculty_Research_Highlights_Nov2026_Partners.html`) as the email body, with a preheader he wrote ("Six faculty, 26
+  featured studies: institutional landlords, agent commissions, headquarters relocations, the TBA market and CMBS
+  risk retention."), an "In this issue" line of in-page anchor links, a gold "Contact the Newman Institute" mailto
+  button, the Institute's postal address and the unsubscribe footer. iContact kept the page's style block and
+  rehosted the photo. Copy of the sent message: `~/Desktop/Baruch College Real Estate Faculty Research Highlights-
+  November 2026.eml` (Dropbox-only; not in git).
+- Assistant read the sent message: text identical to the audited page (no typos found); rendered in Chrome, clean.
+  Caveats reported to the author: (1) the in-page anchors ("In this issue", "(above)") do not work in most mail
+  clients; (2) the HTML part is 100.5 KB quoted-printable against Gmail's 102 KB clipping limit, so some Gmail readers
+  may see "[Message clipped]" with the contact block and unsubscribe hidden behind "View entire message";
+  (3) Outlook desktop ignores grid/flex/sticky CSS, so the stat band and identity row stack vertically there.
+  Next edition: send the teaser with the button to the hosted page, or keep the long form under ~80 KB.
+
 ## 2026-11-30 (evening): hosted in Dropbox; the iContact email now carries live links
 - Author copied the partner web page, a PDF, the split teaser and the cover photo to
   `Dropbox/Yildiray_Eun/Newsletters/Research Updates/` and asked for "the link from the same dropbox folder" in the email.
