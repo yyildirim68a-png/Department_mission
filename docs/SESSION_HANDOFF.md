@@ -57,6 +57,21 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (afternoon, 6): split-header teaser, after the author's screenshot of a dean's annual-report email
+- Author: "something like this that can go with the icontact email blast" (screenshot: navy title block left, campus
+  photo right, centered bold tagline, one paragraph, big navy button). `docs/email/build_teaser_email.py` gained
+  `TEASER_LAYOUT=split`: header row = navy block (350 px: white two-line department line, gold NOVEMBER 2026,
+  FACULTY / RESEARCH / HIGHLIGHTS in 38 px white, gold bar) + 290x300 photo crop (`docs/email/newman_hall_290x300.jpg`,
+  host it); then tagline (21 px bold, centered), the page-2 sentence and the "full edition has" sentence (17 px),
+  the button (18x38 px padding, 17 px type); no stat band (the web page carries it); contact footer as before.
+  Build: `TEASER_EDITION=partners TEASER_LAYOUT=split python3 docs/email/build_teaser_email.py` ->
+  `Institute_Research_Teaser_Nov2026_Partners_Split.html/.md/.pdf/.png`. Stacked outputs unchanged (cmp); the split
+  .md text is identical to the audited stacked .md; tags balanced; two [verify] lines (PARTNERS_PAGE_URL, PHOTO_URL)
+  until hosted. First build wrapped the department line mid-name in a 320 px block; fixed by 350/290 and 0.6 px
+  letter-spacing, rendered and checked.
+- Recommended send: this split variant with the covering text of (afternoon, 5) if iContact's editor is used for the
+  body, or the HTML pasted into iContact's source view as is.
+
 ## 2026-11-30 (afternoon, 5): covering text for the iContact send
 - Author: the partner edition goes out through iContact with a link to the HTML page. Draft covering email:
   `docs/email/2026-11-30_icontact_blast_text.md` (subject as the teaser; greeting to friends of the Institute; the
