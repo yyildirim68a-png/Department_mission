@@ -57,6 +57,27 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (evening): hosted in Dropbox; the iContact email now carries live links
+- Author copied the partner web page, a PDF, the split teaser and the cover photo to
+  `Dropbox/Yildiray_Eun/Newsletters/Research Updates/` and asked for "the link from the same dropbox folder" in the email.
+  Found: the PDF he copied was the 18-page Chrome print of the web page (docs/web preview), not the 11-page partner
+  edition; replaced with the edition (md5 33aaa500c0caf50332d4f1585626e1fd). Added `newman_hall_290x300.jpg`.
+- Dropbox share links created through the author's Chrome session (dropbox.com), all set to "anyone with link can
+  view" (the account default was "only people invited", which would have blocked recipients): the web page (HTML),
+  the PDF, the 290x300 email photo, the cover photo. Dropbox renders the HTML in its file viewer (menu, fonts, anchors
+  work; checked in the browser), but a relative image path does not resolve there, so the partner web page now loads
+  the cover photo from the photo's share link with `raw=1` (`PARTNERS_PHOTO_URL` in `docs/web/build_research_page.py`;
+  the default page keeps the relative file). The "Download the full edition (PDF)" button on the page's Institute
+  block now points to the PDF link.
+- `docs/email/build_teaser_email.py`: `PARTNERS_PAGE_URL`, `PARTNERS_PDF_URL`, `PARTNERS_PHOTO_URL` set to the
+  Dropbox links; the split partner teaser has no [verify] lines left (button -> web page; "Prefer a PDF?" -> PDF;
+  header photo -> raw link). Rebuilt; the rebuilt page and email copied over the Dropbox copies (same file names).
+  The links are in the builders (tracked only via this handoff: `docs/web/` and `docs/email/` remain untracked).
+- Caveats for the author: a Dropbox share link to an HTML file opens inside Dropbox's viewer with its own toolbar
+  ("Open in", download, share); fine for a newsletter, but a Zicklin-hosted page would look cleaner. iContact may
+  copy the header image into its own library when the HTML is pasted; if the photo does not show in the test send,
+  upload `newman_hall_290x300.jpg` to iContact's image library and point the img tag at it.
+
 ## 2026-11-30 (afternoon, 6): split-header teaser, after the author's screenshot of a dean's annual-report email
 - Author: "something like this that can go with the icontact email blast" (screenshot: navy title block left, campus
   photo right, centered bold tagline, one paragraph, big navy button). `docs/email/build_teaser_email.py` gained
