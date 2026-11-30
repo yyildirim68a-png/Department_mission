@@ -69,6 +69,17 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   partner edition's page 4 and faculty pages; an eighth row, Hu's stamp duty, dropped for space); why Baruch; how an
   engagement works (PROPOSED working terms); contacts = author + Margo Weaker from their email signatures. Rendered
   and checked after each layout pass. Copy in `Yildiray_Eun/Faculty Publications/` (md5 match). README row.
+- Sonnet audit round 1 (2026-11-30): layout clean, md5 match, no new promises beyond industry.py; wording looser or
+  stronger than the partner edition in several rows. Fixed at the source: Coven "in the model ... 25% fewer rentals"
+  + "under revision" marker; Gilbukh "least experienced tenth ... than with the most experienced"; Hu "at least two
+  years"; Li question made descriptive ("end up in") and "about twice"; Yildirim "relative to agency deals", "loans
+  took 44 days longer", "better-capitalized underwriters"; Yoon "closures fall ... losses stay" + "under revision";
+  who-we-are no longer places the faculty "at" the Institute or quotes its address (footer keeps it); data sentence
+  back to the edition's wording; Speaker Series named, Simon talk "in December"; workshop "organized jointly with";
+  "Applied work on the city", reports "(2022 to 2025)"; Scope "most engagements begin with". Builder hardened: builds
+  to a temp file and writes the output only if it is one page (ONEPAGER_KEEP=1 keeps an overflowing build for
+  inspection), usage message. Contact titles shortened to one line each to keep one page. Rebuilt, rendered,
+  synced (md5 match). Round 2 audit launched.
 - Waiting on the author: confirm engagement modes and working terms, confirm contacts, send the draft to Margo for
   her ideas. Open: David's "design professional" and "send to President Wu and Dean Weber" suggestions.
 
