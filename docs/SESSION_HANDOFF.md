@@ -57,6 +57,14 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (afternoon, 5): covering text for the iContact send
+- Author: the partner edition goes out through iContact with a link to the HTML page. Draft covering email:
+  `docs/email/2026-11-30_icontact_blast_text.md` (subject as the teaser; greeting to friends of the Institute; the
+  department's one-sentence identity and statement; four-bullet contents list following the edition's cover; [LINK]
+  placeholder for the hosted partner web page; the Institute's sponsored-research invitation from NEWMAN text;
+  signature = the CONTACT block). Counts 6/26/19/7 from the stat band. Author replaces [LINK] once the page is
+  hosted; the teaser HTML remains the designed alternative.
+
 ## 2026-11-30 (afternoon, 4): department line pure white, two lines, in the web hero and the teaser header
 - Author sent a screenshot of the web hero and asked for "this type of heading, in particular white for the
   department". Web `.kicker`: #fff, weight 700, line-height 1.6, text broken after "Real Estate" (department on the
