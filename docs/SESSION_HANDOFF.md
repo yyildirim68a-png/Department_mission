@@ -2,7 +2,7 @@
 
 ## START HERE
 
-**Current state (2026-11-28; David Shulman's funding-oriented comments received, see the 2026-11-28 block and memo; newest files: `_Partners.pdf` (11 pp) = v4 + four studies in detail + convening page (2026-11-28 block; for funders, v4 stays the blast); `_Brief_v4.pdf` = v3 + a real page-3 crosswalk (topic phrases, no Core/Related); `_Brief_v3.pdf` = v2 + page-2 findings + de-duplicated page 2; contact block tried and removed (author to choose v2/v3/v4); research-areas table removed from the brief (both designs now 9 pp; it stays in the industry edition and on the web page); teaser email with the v2 cover + web page as the document (2026-11-26 blocks); the "sans" design option, `Faculty_Research_Highlights_Nov2026_Brief_v2.pdf` and the web page in `docs/web/`, see the 2026-11-25 block; 2026-11-24: Heejin Yoon's profile revision).** This folder is the working home for the Newman Department of Real Estate
+**Current state (2026-11-30: one-page industry cheat sheet revised after Margo Weaker's comments, see the top 2026-11-30 block; partner-edition teaser email variant built. Earlier: 2026-11-28; David Shulman's funding-oriented comments received, see the 2026-11-28 block and memo; newest files: `_Partners.pdf` (11 pp) = v4 + four studies in detail + convening page (2026-11-28 block; for funders, v4 stays the blast); `_Brief_v4.pdf` = v3 + a real page-3 crosswalk (topic phrases, no Core/Related); `_Brief_v3.pdf` = v2 + page-2 findings + de-duplicated page 2; contact block tried and removed (author to choose v2/v3/v4); research-areas table removed from the brief (both designs now 9 pp; it stays in the industry edition and on the web page); teaser email with the v2 cover + web page as the document (2026-11-26 blocks); the "sans" design option, `Faculty_Research_Highlights_Nov2026_Brief_v2.pdf` and the web page in `docs/web/`, see the 2026-11-25 block; 2026-11-24: Heejin Yoon's profile revision).** This folder is the working home for the Newman Department of Real Estate
 research-identity project: a git clone of GitHub `yyildirim68a-png/Department_mission` (created 2026-11-23;
 **still PUBLIC as of this entry**, see Open decisions). Two deliverables live here:
 1. The six markdown drafts at the root (README, MISSION, RESEARCH_PILLARS, FACULTY_RESEARCH, STRATEGIC_DIRECTION,
@@ -56,6 +56,40 @@ PDFs never go to GitHub (copyright + personal data); git tracks only text and co
 private. Every number in the drafts and the booklet traces to a CV line, a public page or the October booklet.
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
+
+## 2026-11-30 (later): Margo's comments on the one-pager; partner-edition teaser email
+- Margo Weaker's reply (pasted by the author): "this is great"; her name may be listed; the "what we can do" bullets
+  all seem reasonable (she asks the author whether he sees a problem); on Why Baruch: "the room" unclear, Speaker
+  Series wording (one BXP executive; "in December" stale from tomorrow; past/future speakers?), add private-sector
+  professionals to the forum line with an adjective showing experience, and a short plug for the faculty's breadth.
+  Memo updated: `docs/2026-11-30_margo_onepager_cheat_sheet.md` (section "Margo's reply").
+- `booklet/content/onepager.py` WHY rewritten: "Industry leaders on campus" (Owen Thomas, Chairman and CEO of BXP,
+  May 2026; Eli Simon, CEO of Simon Property Group, December 9, 2026; symposium; forum "with the city's housing
+  agencies and senior executives from the private sector"; workshop), new "Breadth of expertise" bullet (the six
+  topic areas of industry.py's MAP), "Applied work on the city" shortened. Dates instead of tenses, so nothing goes
+  stale after Dec 9 (the earlier "rebuild after Dec 9" item is closed). To keep one page, `build_onepager.py`:
+  header 92 pt, bullet leading 9.9, map cell leading 9.7, map padding 1/1.2, faculty-line leading 9.5, frame
+  bottom 37 with the footer rule at 31. Rebuilt (1 page), rendered and checked, Dropbox copy synced (md5
+  d904ea98424e90ff89d21a6102de7f92). README row updated.
+- Sonnet audit: all WHY claims supported (partners.py SPEAKERS/SECTIONS, industry.py, the forum poster), rest of
+  the page unchanged word for word, layout clean, nothing date-sensitive. One cosmetic note (NYC EDC is an
+  economic development agency) left. No fixes, so no second round.
+- Draft reply to Margo: `docs/email/2026-11-30_to_margo_reply.md` (answers her "could there be a problem?" with the
+  one-page-scope safeguard; says the sheet is ready to send if it reads right to her).
+- The 2026-11-30 morning request "put [the partner edition] in iContact form like FSU": the model is the FIU-style
+  teaser of 2026-11-26 (`docs/email/build_teaser_email.py`). Added `TEASER_EDITION=partners`: same teaser, the
+  "what the full edition has" sentence lists the five market-relevance studies and this year's speakers and
+  conferences, and the button targets `PARTNERS_PDF_URL` (None until the 11-page PDF is hosted; a red [verify] line
+  shows meanwhile). Outputs `docs/email/Institute_Research_Teaser_Nov2026_Partners.html/.md/.pdf/.png`; the
+  default teaser output is byte-identical to before. Note: `docs/email/` builders and outputs and `booklet/` are
+  still untracked in git (pre-existing); only the memos and this handoff are committed.
+- Not touched, flagged to the author: the working tree has uncommitted edits to `.gitignore`, `FACULTY_RESEARCH.md`,
+  `MISSION.md` (adds a sentence reaching into urban economics, which the standing rule discourages) and
+  `RESEARCH_PILLARS.md` from an earlier session. Author to decide whether to commit or revert them.
+- Waiting on the author: send the reply and the rebuilt one-pager to Margo; host the partner edition PDF and set
+  `PARTNERS_PDF_URL` and `PHOTO_URL` before the teaser goes into iContact; the earlier open items (engagement modes
+  and working terms unconfirmed by the author; David's design-professional and President Wu/Dean Weber
+  suggestions; repo to private).
 
 ## 2026-11-30: one-page industry cheat sheet (Margo Weaker's request)
 - Author pasted the "Dept" thread: David Shulman (2026-11-29) calls the partner edition "much better", suggests a
