@@ -57,6 +57,31 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (afternoon): web version of the partner edition (for the iContact teaser)
+- Author: "update icontact email version in web folder using attached pdf" (the partner edition). The web folder holds
+  the single-page web version of the brief that the teaser email's button targets, so the partner edition got its own
+  web page: `WEB_EDITION=partners python3 docs/web/build_research_page.py` ->
+  `docs/web/Faculty_Research_Highlights_Nov2026_Partners.html` (+ .png/.pdf previews). It mirrors the 11-page PDF
+  page by page: overview = PDF page 2 (one-sentence intro, statement box, journals/data paragraph, proposition, "A few
+  recent findings" Coven/Hu/Yoon, the Institute block with the "Download the full edition (PDF)" button once
+  `PARTNERS_PDF_URL` is set); Three Linked Research Questions with the topic-phrase crosswalk and no "Faculty
+  examples" lines (page 3); Research with Direct Market Relevance, five studies (page 4); Convening the Field (page 5;
+  the PDF's "(page 2)" cross-reference becomes a link "above" to the Institute block); the six faculty pages; contact
+  footer. The research-areas table (web-only, not in the PDF) is left out of this variant; the end-of-page Institute
+  section is not repeated. Menu: Overview, Newman Institute, Three Questions, Market Relevance, Convening, faculty,
+  Contact. The default web page is byte-identical to before (checked with cmp).
+- Teaser (`docs/email/build_teaser_email.py`, `TEASER_EDITION=partners`): the button now targets `PARTNERS_PAGE_URL`
+  (this web page), with `PARTNERS_PDF_URL` for the optional "Download the full edition (PDF)" line; both None until
+  hosted ([verify] lines show). Default teaser output unchanged (cmp).
+- Sonnet audit (consistency, not provenance): every sentence of PDF pages 2 to 5 on the page in order; faculty
+  sections, counts, titles, status lines and takeaways match pages 6 to 11; all 12 anchors resolve; no placeholder
+  strings; rendering clean, footer present. Cosmetic: screenshot height was too tall; set back to 14500 px (content
+  ends at ~13,900 px). No fixes needed, so no second round.
+- Git: `docs/web/`, `docs/email/` and `booklet/` remain untracked (pre-existing); this entry and the README row are
+  the committed record. Files to host before the teaser is sent: the partner web page (+ `newman_hall_cover.jpg`
+  next to it), the partner PDF, the 640x220 header photo; then set `PARTNERS_PAGE_URL`, `PARTNERS_PDF_URL`,
+  `PHOTO_URL` and rebuild.
+
 ## 2026-11-30 (later): Margo's comments on the one-pager; partner-edition teaser email
 - Margo Weaker's reply (pasted by the author): "this is great"; her name may be listed; the "what we can do" bullets
   all seem reasonable (she asks the author whether he sees a problem); on Why Baruch: "the room" unclear, Speaker
