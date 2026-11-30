@@ -57,6 +57,21 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30: one-page industry cheat sheet (Margo Weaker's request)
+- Author pasted the "Dept" thread: David Shulman (2026-11-29) calls the partner edition "much better", suggests a
+  design professional and sending it to President Wu and Dean Weber; Margo Weaker (2026-11-29) wants a one-page,
+  bullet-point "cheat sheet" in layman's terms that connects research to industry "problems", with the partner edition
+  as the backup. Author: "I think we also need a one page teaser." Memo:
+  `docs/2026-11-30_margo_onepager_cheat_sheet.md`.
+- Built `Research_Partnerships_OnePager_Nov2026.pdf` (1 page; `booklet/content/onepager.py`,
+  `booklet/build_onepager.py`, sans design, build fails on overflow). Sections: who we are; what we can do (the
+  industry edition's PROPOSED engagement modes, condensed); 7-row question/evidence map (numbers copied from the
+  partner edition's page 4 and faculty pages; an eighth row, Hu's stamp duty, dropped for space); why Baruch; how an
+  engagement works (PROPOSED working terms); contacts = author + Margo Weaker from their email signatures. Rendered
+  and checked after each layout pass. Copy in `Yildiray_Eun/Faculty Publications/` (md5 match). README row.
+- Waiting on the author: confirm engagement modes and working terms, confirm contacts, send the draft to Margo for
+  her ideas. Open: David's "design professional" and "send to President Wu and Dean Weber" suggestions.
+
 ## 2026-11-28 (evening): can the Partners edition go to every group?
 - Author asked whether `_Partners.pdf` can be used for all groups and what each group should take from it. Assessment
   (chat): yes, it is usable for everyone; the only pitch-specific text is the page-4 intro ("decisions that investors,
