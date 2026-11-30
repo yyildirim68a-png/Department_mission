@@ -57,6 +57,15 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (afternoon, 2): journals line under the contact block reworded
+- Author: the "Featuring research published in the American Economic Review, ..." line sat directly under his name in
+  the contact block of the web pages and the teaser emails and read as his own publication list ("I dont want this
+  sound my paper"). New `A.COVER['featuring_dept']` in `booklet/content/additions.py`: "Research by the department's
+  faculty has appeared in ..." (same journals, same order), printed ABOVE the Contact label in
+  `docs/web/build_research_page.py` and `docs/email/build_teaser_email.py` (HTML and .md). The PDF covers keep the
+  original "Featuring ..." line, where it stands alone on the cover. Rebuilt both web pages and both teasers;
+  footers rendered and checked. Small change, no separate audit round.
+
 ## 2026-11-30 (afternoon): web version of the partner edition (for the iContact teaser)
 - Author: "update icontact email version in web folder using attached pdf" (the partner edition). The web folder holds
   the single-page web version of the brief that the teaser email's button targets, so the partner edition got its own
