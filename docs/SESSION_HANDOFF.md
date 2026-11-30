@@ -69,6 +69,8 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   .md text is identical to the audited stacked .md; tags balanced; two [verify] lines (PARTNERS_PAGE_URL, PHOTO_URL)
   until hosted. First build wrapped the department line mid-name in a 320 px block; fixed by 350/290 and 0.6 px
   letter-spacing, rendered and checked.
+- Author (evening): header to read date / title / subtitle. Subtitle "Research Focus and Recent Publications, 2022–2026"
+  added under the gold bar (Montserrat light 13.5 px, #dfe7f0); title 36 px to make room. Rebuilt and rendered.
 - Recommended send: this split variant with the covering text of (afternoon, 5) if iContact's editor is used for the
   body, or the HTML pasted into iContact's source view as is.
 
