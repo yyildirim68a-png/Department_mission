@@ -57,6 +57,13 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (afternoon, 4): department line pure white, two lines, in the web hero and the teaser header
+- Author sent a screenshot of the web hero and asked for "this type of heading, in particular white for the
+  department". Web `.kicker`: #fff, weight 700, line-height 1.6, text broken after "Real Estate" (department on the
+  first line, "Zicklin School of Business · Baruch College" on the second); teaser header the same (#ffffff, 700).
+  Rebuilt both web pages and both teasers; headers rendered side by side and checked. PDF covers and the one-pager
+  header still use the print design's small light-grey spaced caps; change them only if the author asks.
+
 ## 2026-11-30 (afternoon, 3): department line in the headers made more visible
 - Author asked whether "The William Newman Department of Real Estate · Zicklin School of Business · Baruch College"
   could be "better seen". Teaser email header: 9.5px grey -> 12px near-white, on two deliberate lines (department /
