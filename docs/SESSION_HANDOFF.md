@@ -80,8 +80,14 @@ paper is 2023 (REE 51(2)), not 2022 as her CV says.
   to a temp file and writes the output only if it is one page (ONEPAGER_KEEP=1 keeps an overflowing build for
   inspection), usage message. Contact titles shortened to one line each to keep one page. Rebuilt, rendered,
   synced (md5 match). Round 2 audit launched.
-- Waiting on the author: confirm engagement modes and working terms, confirm contacts, send the draft to Margo for
-  her ideas. Open: David's "design professional" and "send to President Wu and Dean Weber" suggestions.
+- Round 2 audit: pass on all six checks; three cosmetic notes left as is ("retail shocks" vs "a retail demand
+  shock"; "keep control of" vs "retain academic independence over"; "MLS listings" not in the page-2 data sentence).
+- Author's plan (2026-11-30): the longer version (partner edition, David-approved) goes to the Institute email
+  blast, everyone; the one-pager goes to industry people who ask what we do. Draft email to Margo:
+  `docs/email/2026-11-30_to_margo_onepager.md` (author sends, attaching the one-pager).
+- Waiting on the author: Margo's markup; confirm engagement modes and working terms; confirm contacts. Open: David's
+  "design professional" and "send to President Wu and Dean Weber" suggestions; rebuild the one-pager after Dec 9
+  ("in December" in Why Baruch).
 
 ## 2026-11-28 (evening): can the Partners edition go to every group?
 - Author asked whether `_Partners.pdf` can be used for all groups and what each group should take from it. Assessment
