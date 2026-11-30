@@ -57,6 +57,13 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (afternoon, 3): department line in the headers made more visible
+- Author asked whether "The William Newman Department of Real Estate · Zicklin School of Business · Baruch College"
+  could be "better seen". Teaser email header: 9.5px grey -> 12px near-white, on two deliberate lines (department /
+  school · college) so nothing wraps on its own (`docs/email/build_teaser_email.py`). Web hero kicker: 11px -> 13px,
+  near-white (`docs/web/build_research_page.py`, `.kicker`). Rebuilt both teasers and both web pages; headers
+  rendered and compared before/after. PDF covers and the one-pager header unchanged.
+
 ## 2026-11-30 (afternoon, 2): journals line under the contact block reworded
 - Author: the "Featuring research published in the American Economic Review, ..." line sat directly under his name in
   the contact block of the web pages and the teaser emails and read as his own publication list ("I dont want this
