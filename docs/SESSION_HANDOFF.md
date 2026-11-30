@@ -57,6 +57,19 @@ private. Every number in the drafts and the booklet traces to a CV line, a publi
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
 
+## 2026-11-30 (night): "2022 to 2025" was a typo; the NYC Housing Market Trends series runs to 2026
+- Author, after the send: the quarterly NYC Housing Market Trends range "(2022 to 2025)" should be "2022 to 2026". The
+  range had been read from the Institute's research page on 2026-11-23; the author's statement is now the source
+  (comment above NEWMAN in `booklet/content/industry.py`). Fixed in the three places that carry it:
+  `industry.py` NEWMAN text (brief/v2/v3/v4/partner page 2 and both web pages), `docs/email/build_institute_email.py`
+  (long emails), `booklet/content/onepager.py` (Why Baruch bullet). Rebuilt: Brief, v2, v3, v4, Partners, Industry
+  (does not print the range), one-pager (still one page), both web pages, both long emails. Verified by text
+  extraction: no PDF or HTML output carries "2022 to 2025"; the long edition never did. Copies synced to
+  `Yildiray_Eun/Faculty Publications/` (seven PDFs) and the partner page + PDF replaced in place in
+  `Yildiray_Eun/Newsletters/Research Updates/` (Dropbox share links unchanged). The sent email of 17:16 carries the
+  old "2025"; nothing to do about it. `docs/2026-11-23_institute_research_update_email.md` (a superseded draft)
+  still says 2025 and is left as a record.
+
 ## 2026-11-30 (evening, 2): the blast went out; what was sent and how it reads
 - SENT 2026-11-30 17:16 from the Institute's iContact account (from name "The Steven L. Newman Real Estate
   Institute", reply-to newman.institute@baruch.cuny.edu). Subject: "Baruch College Real Estate Faculty Research
