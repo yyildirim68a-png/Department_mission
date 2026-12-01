@@ -2,7 +2,17 @@
 
 ## START HERE
 
-**Current state (2026-11-30: one-page industry cheat sheet revised after Margo Weaker's comments, see the top 2026-11-30 block; partner-edition teaser email variant built. Earlier: 2026-11-28; David Shulman's funding-oriented comments received, see the 2026-11-28 block and memo; newest files: `_Partners.pdf` (11 pp) = v4 + four studies in detail + convening page (2026-11-28 block; for funders, v4 stays the blast); `_Brief_v4.pdf` = v3 + a real page-3 crosswalk (topic phrases, no Core/Related); `_Brief_v3.pdf` = v2 + page-2 findings + de-duplicated page 2; contact block tried and removed (author to choose v2/v3/v4); research-areas table removed from the brief (both designs now 9 pp; it stays in the industry edition and on the web page); teaser email with the v2 cover + web page as the document (2026-11-26 blocks); the "sans" design option, `Faculty_Research_Highlights_Nov2026_Brief_v2.pdf` and the web page in `docs/web/`, see the 2026-11-25 block; 2026-11-24: Heejin Yoon's profile revision).** This folder is the working home for the Newman Department of Real Estate
+**Current state (2026-12-01).** The November 2026 edition is OUT: the partner edition's web page went to the Institute's
+iContact list on 2026-11-30 at 17:16 (see the 2026-11-30 evening blocks); the partner page, PDF and photos are hosted in
+`Dropbox/Yildiray_Eun/Newsletters/Research Updates/` with share links, and the only post-send correction (NYC Housing Market
+Trends "2022 to 2026") is in every rebuilt output but not in the sent message. Current deliverables, all synced to
+`Yildiray_Eun/Faculty Publications/` (md5 checked 2026-12-01): `_Partners.pdf` (11 pp, the edition that was sent, for funders and
+the blast), `_Brief_v4.pdf` (9 pp), `_Brief_v3.pdf`, `_Brief_v2.pdf`, `_Brief.pdf`, `_Industry.pdf` (10 pp), the long edition
+(72 pp) and `Research_Partnerships_OnePager_Nov2026.pdf` (1 p, Margo Weaker's cheat sheet, revised after her comments; reply
+drafted in `docs/email/2026-11-30_to_margo_reply.md`, author sends). Nothing changed between the 2026-11-30 night block and this
+entry; the 2026-12-01 session only refreshed this block. Earlier milestones: 2026-11-28 David Shulman's funding comments and
+the partner edition; 2026-11-26 the brief shrank to 9 pp and the teaser email; 2026-11-25 the "sans" design; 2026-11-24
+Heejin Yoon's profile revision. This folder is the working home for the Newman Department of Real Estate
 research-identity project: a git clone of GitHub `yyildirim68a-png/Department_mission` (created 2026-11-23;
 **still PUBLIC as of this entry**, see Open decisions). Two deliverables live here:
 1. The six markdown drafts at the root (README, MISSION, RESEARCH_PILLARS, FACULTY_RESEARCH, STRATEGIC_DIRECTION,
@@ -15,7 +25,14 @@ research-identity project: a git clone of GitHub `yyildirim68a-png/Department_mi
    booklet (`Faculty_Research_Highlights_Industry_Summaries.pdf`, 51 pp) is untouched.
 Dropbox-only (git-ignored): all PDFs (21 journal articles, 5 CVs, both booklets) and the confidential memo.
 
-**Waiting on.** The author to (1) switch the repo to private, (2) go through the [verify] list in
+**Waiting on (2026-12-01).** The author to (a) send the one-pager and the drafted reply to Margo Weaker; (b) decide on David
+Shulman's two suggestions (a design professional; sending the edition to President Wu and Dean Weber); (c) confirm the
+PROPOSED engagement modes and working terms printed in the industry edition and the one-pager; (d) decide whether to commit or
+revert the uncommitted edits to `.gitignore`, `FACULTY_RESEARCH.md`, `MISSION.md`, `RESEARCH_PILLARS.md`; (e) the standing
+items below. Next edition: send the teaser with a button to the hosted page, or keep the pasted HTML under ~80 KB (Gmail clips
+at 102 KB). The Eli Simon talk (Dec 9, 2026) is dated in every output, so nothing needs a rebuild after it.
+
+**Waiting on (standing, from 2026-11-23).** The author to (1) switch the repo to private, (2) go through the [verify] list in
 `docs/2026-11-23_booklet_nov2026_build.md` before the booklet goes out, (3) decide whether the three Maggie Hu
 papers missing from the summaries should get summaries (they are now listed on her page as "not summarized"),
 (4) supply a Yildirim CV, (5) confirm Heejin Yoon's title (TITLES in additions.py; ask him when replying to his 2026-11-24 email), review the self-contained Institute email (`docs/email/`, Option C, recommended) or choose A/B and resolve the [verify] items in the draft
@@ -56,6 +73,18 @@ PDFs never go to GitHub (copyright + personal data); git tracks only text and co
 private. Every number in the drafts and the booklet traces to a CV line, a public page or the October booklet.
 Hiring tests, rubric weights and candidate names never enter outward-facing documents. Gilbukh price-to-rent
 paper is 2023 (REE 51(2)), not 2022 as her CV says.
+
+## 2026-12-01: handoff refreshed; no document changes
+- Author typed "handoff". State checked: no file in the project is newer than the 2026-11-30 18:10 handoff; the nine root PDFs
+  are md5-identical to their `Yildiray_Eun/Faculty Publications/` copies; the hosted partner page and PDF in
+  `Yildiray_Eun/Newsletters/Research Updates/` carry the 18:09 rebuild (the "2022 to 2026" fix). Repo still PUBLIC
+  (`gh repo view`: visibility PUBLIC, last push 2026-11-30 23:10 UTC). Tracked in git: the md drafts, `booklet/README.md`,
+  the memos, the three 2026-11-30 email drafts and this handoff; `booklet/` code and content, `docs/web/`, `docs/email/`
+  builders and outputs remain untracked (pre-existing). No Dropbox share links or phone numbers are in tracked files
+  (checked with git grep); the links live only in the untracked builders.
+- START HERE rewritten: current state as of today (edition sent, hosted copies, deliverable list) and a dated Waiting-on
+  list ahead of the standing 2026-11-23 list. Memory entry updated. Committed and pushed (this file only).
+- Next: author's items in Waiting on (2026-12-01). Nothing is scheduled; the Dec 9 Eli Simon talk needs no rebuild.
 
 ## 2026-11-30 (night): "2022 to 2025" was a typo; the NYC Housing Market Trends series runs to 2026
 - Author, after the send: the quarterly NYC Housing Market Trends range "(2022 to 2025)" should be "2022 to 2026". The
